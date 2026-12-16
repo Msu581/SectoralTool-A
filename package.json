@@ -1,0 +1,12 @@
+{
+  "name": "coe-verification-suite",
+  "private": true,
+  "description": "Dev-only: unit tests for the verification tools. The site itself has no build step.",
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.js\""
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.3",
+    "pdfjs-dist": "^3.11.174"
+  }
+}
